@@ -3,7 +3,7 @@
 (function()
     local okBoot, errBoot = pcall(function()
         print("[.BlackOrder X Loader] Memulai aktivasi...")
-        local API_BASE = "https://dominion-auth.vercel.app"
+        local API_BASE = "blackorder-sp24x.vercel.app"
         local KEY_FILE = "DominionX_key.txt"
 
         local Http = game:GetService("HttpService")
