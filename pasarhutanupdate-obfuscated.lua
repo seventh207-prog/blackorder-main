@@ -1,5 +1,5 @@
 -- [[ .BlackOrder X Licensed Loader ]]
--- https://github.com/seventh207-prog/blackorder
+-- https://github.com/seventh207-prog/blackorder-main
 (function()
     local okBoot, errBoot = pcall(function()
         print("[.BlackOrder X Loader] Memulai aktivasi...")
